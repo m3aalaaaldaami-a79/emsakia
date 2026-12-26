@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --night:#0a1c38;
+  --night2:#10294f;
+  --gold:#c9a24b;
+  --gold-soft:#e8d5a3;
+  --paper:#f8f2e4;
+  --paper2:#fffaf0;
+  --ink:#1d2a3d;
+  --muted:#6b6a5e;
+  --line:#e3d7bd;
+  --teal:#14655c;
+}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans Arabic',system-ui,sans-serif}
+.font-amiri{font-family:'Amiri',serif}
+.tnum{font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.starfield{
+  background-image:
+    radial-gradient(1.5px 1.5px at 12% 22%, rgba(255,255,255,.85) 50%, transparent 51%),
+    radial-gradient(1px 1px at 32% 12%, rgba(255,255,255,.7) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 58% 30%, rgba(255,255,255,.6) 50%, transparent 51%),
+    radial-gradient(1px 1px at 76% 16%, rgba(255,255,255,.8) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 90% 38%, rgba(255,255,255,.55) 50%, transparent 51%),
+    radial-gradient(1px 1px at 45% 44%, rgba(255,255,255,.5) 50%, transparent 51%),
+    radial-gradient(1px 1px at 5% 55%, rgba(255,255,255,.6) 50%, transparent 51%),
+    radial-gradient(1px 1px at 68% 58%, rgba(255,255,255,.45) 50%, transparent 51%);
+}
+.arch{border-radius:999px 999px 18px 18px}
+.rowline{border-bottom:1px solid var(--line)}
+::selection{background:var(--gold);color:var(--night)}
